@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system;
+  background: #eaf5ef;
+  overflow: hidden;
+}
+
+/* Screens */
+.screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 1.5s ease;
+}
+
+.screen.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Intro */
+#intro h1 {
+  color: white;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+#intro {
+  background: linear-gradient(135deg, #9fd5b3, #6fbfa3);
+}
+
+#intro button {
+  opacity: 0;
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  color: #4b7c67;
+  font-size: 1rem;
+  transition: opacity 1s ease;
+}
+
+/* Card */
+.card {
+  width: 92%;
+  max-width: 390px;
+  background: #f4faf7;
+  border-radius: 26px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.map-img {
+  width: 100%;
+  border-radius: 18px;
+}
+
+/* Final text */
+#soonText {
+  margin-top: 18px;
+  font-size: 1rem;
+  color: #355f4e;
+  opacity: 0;
+  transition: opacity 2s ease;
+}
+.top-text {
+  font-size: 1.1rem;
+  color: #355f4e;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.below-text {
+  font-size: 0.95rem;
+  color: #5f7f71;
+  margin-top: 12px;
+}
+
+#soonText {
+  margin-top: 18px;
+  font-size: 1rem;
+  color: #355f4e;
+  opacity: 0;
+  transition: opacity 2s ease;
+}
